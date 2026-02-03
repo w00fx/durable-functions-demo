@@ -1,0 +1,16 @@
+{
+  "body": "{\"customerName\": \"John Doe\", \"productName\": \"Laptop\", \"quantity\": 1, \"price\": 999.99}",
+  "resource": "/orders",
+  "path": "/orders",
+  "httpMethod": "POST",
+  "headers": {
+    "Content-Type": "application/json"
+  },
+  "queryStringParameters": null,
+  "pathParameters": null,
+  "requestContext": {
+    "resourcePath": "/orders",
+    "httpMethod": "POST",
+    "requestId": "test-request-id"
+  }
+}
